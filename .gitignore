@@ -11,3 +11,10 @@ wwwroot/uploads/
 *.db
 *.db-shm
 *.db-wal
+Treemiix_backend_for_Claude.txt
+PRESENTATION.md
+Treemiix_Script_UA.txt
+build_presentation_v2.py
+presentation/
+shoot.mjs
+

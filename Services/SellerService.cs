@@ -456,9 +456,9 @@ public class SellerService : ISellerService
     private static AdminSellerResponse ToAdminResponse(Seller seller) => new(
         seller.Id,
         seller.UserId,
-        seller.User.Email,
-        seller.User.FirstName,
-        seller.User.LastName,
+        seller.User?.Email ?? string.Empty,
+        seller.User?.FirstName ?? string.Empty,
+        seller.User?.LastName ?? string.Empty,
         seller.StoreName,
         seller.StoreSlug,
         seller.LogoUrl,
